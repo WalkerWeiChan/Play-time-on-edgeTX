@@ -25,8 +25,7 @@ end
 local function run(event)
 
   time = getDateTime()
-  --if time.min == 0 and time.sec == 0 and play == 1 then
-  if time.sec == 0 and play == 1 then
+  if time.min == 0 and time.sec == 0 and play == 1 then
   	playFile("00tmnow.wav")
   	if time.hour <= 12 then
   		playFile("00am.wav")
